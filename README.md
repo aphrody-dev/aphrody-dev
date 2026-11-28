@@ -22,11 +22,11 @@
 
 | Project | Summary | Language | Link |
 |---|---|---|---|
-| **awesome** | Curated awesome catalog of Rust, Bun, GPUI, WebGPU, and AI-first engineering upstreams | — | [aphrody-labs/awesome](https://github.com/aphrody-labs/awesome) |
-| **awc** | awc — Pure-Rust byte-level Assembly Web Compiler (Rust/C/C++/Zig -> Wasm32 + Naga WebGPU WGSL) | Rust | [aphrody-labs/awc](https://github.com/aphrody-labs/awc) |
-| **aui** | AUI — A Bun for UI · A Bun for Design · An Agents Design UI (zero-copy Rust + Naga 30 + Taffy 16 + Base UI + Tailwind v4 + AG-UI) | Rust | [aphrody-labs/aui](https://github.com/aphrody-labs/aui) |
 | **ay** | Open-source pure-Rust engines, headless runtimes, and workers (0 JSC, 0 vendor, Thin-LTO). | Rust | [aphrody-labs/ay](https://github.com/aphrody-labs/ay) |
+| **aui** | AUI — A Bun for UI · A Bun for Design · An Agents Design UI (zero-copy Rust + Naga 30 + Taffy 16 + Base UI + Tailwind v4 + AG-UI) | Rust | [aphrody-labs/aui](https://github.com/aphrody-labs/aui) |
 | **alib** | ALIB — Open-source non-UI polyglot zero-copy shared libraries (Rust core + audited C ABI + Bun FFI) | TypeScript | [aphrody-labs/alib](https://github.com/aphrody-labs/alib) |
-| **plugins** | Shared Antigravity & Claude Code plugins submodule (.agents/plugins). | Shell | [aphrody-labs/plugins](https://github.com/aphrody-labs/plugins) |
+| **awc** | awc — Pure-Rust byte-level Assembly Web Compiler (Rust/C/C++/Zig -> Wasm32 + Naga WebGPU WGSL) | Rust | [aphrody-labs/awc](https://github.com/aphrody-labs/awc) |
+| **awesome** | Curated awesome catalog of Rust, Bun, GPUI, WebGPU, and AI-first engineering upstreams | — | [aphrody-labs/awesome](https://github.com/aphrody-labs/awesome) |
 | **.github** | Org-wide reusable CI workflows, profile, and Fleet BOM for aphrody-labs | — | [aphrody-labs/.github](https://github.com/aphrody-labs/.github) |
+| **plugins** | Shared Antigravity & Claude Code plugins submodule (.agents/plugins). | Shell | [aphrody-labs/plugins](https://github.com/aphrody-labs/plugins) |
 | **skills** | Shared, audited Antigravity & Claude Code skills submodule (.agents/skills). | Python | [aphrody-labs/skills](https://github.com/aphrody-labs/skills) |

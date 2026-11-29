@@ -22,9 +22,9 @@
 
 | Project | Summary | Language | Link |
 |---|---|---|---|
-| **ay** | Open-source pure-Rust engines, headless runtimes, and workers (0 JSC, 0 vendor, Thin-LTO). | Rust | [aphrody-labs/ay](https://github.com/aphrody-labs/ay) |
 | **aui** | AUI — A Bun for UI · A Bun for Design · An Agents Design UI (zero-copy Rust + Naga 30 + Taffy 16 + Base UI + Tailwind v4 + AG-UI) | Rust | [aphrody-labs/aui](https://github.com/aphrody-labs/aui) |
 | **alib** | ALIB — Open-source non-UI polyglot zero-copy shared libraries (Rust core + audited C ABI + Bun FFI) | TypeScript | [aphrody-labs/alib](https://github.com/aphrody-labs/alib) |
+| **ay** | Open-source pure-Rust engines, headless runtimes, and workers (0 JSC, 0 vendor, Thin-LTO). | Rust | [aphrody-labs/ay](https://github.com/aphrody-labs/ay) |
 | **awc** | awc — Pure-Rust byte-level Assembly Web Compiler (Rust/C/C++/Zig -> Wasm32 + Naga WebGPU WGSL) | Rust | [aphrody-labs/awc](https://github.com/aphrody-labs/awc) |
 | **awesome** | Curated awesome catalog of Rust, Bun, GPUI, WebGPU, and AI-first engineering upstreams | — | [aphrody-labs/awesome](https://github.com/aphrody-labs/awesome) |
 | **.github** | Org-wide reusable CI workflows, profile, and Fleet BOM for aphrody-labs | — | [aphrody-labs/.github](https://github.com/aphrody-labs/.github) |

@@ -23,6 +23,8 @@
 | Project | Summary | Language | Link |
 |---|---|---|---|
 | **ay** | Open-source pure-Rust engines, headless runtimes, and workers (0 JSC, 0 vendor, Thin-LTO). | Rust | [aphrody-labs/ay](https://github.com/aphrody-labs/ay) |
+| **shenron** | Shenron (dragonballfr.com): Rust API/CLI, Bun web UI, Discord bot, OCR/Studio pipeline, and Cloudflare CDN (.cloudflare/). | TypeScript | [aphrody-labs/shenron](https://github.com/aphrody-labs/shenron) |
+| **shenron-plugin** | Official standalone Dragon Ball & Shenron (dragonballfr.com) plugin for Claude Code and Antigravity CLI | JavaScript | [aphrody-labs/shenron-plugin](https://github.com/aphrody-labs/shenron-plugin) |
 | **bunix** | Bun upstream + native WASI/Component Model (wasmtime), WebGPU (wgpu), coreutils (uutils) and Cloudflare bindings; JSC kept | Rust | [aphrody-labs/bunix](https://github.com/aphrody-labs/bunix) |
 | **.github** | Org-wide reusable CI workflows, profile, and Fleet BOM for aphrody-labs | — | [aphrody-labs/.github](https://github.com/aphrody-labs/.github) |
 | **plugins** | Shared Antigravity & Claude Code plugins submodule (.agents/plugins). | Shell | [aphrody-labs/plugins](https://github.com/aphrody-labs/plugins) |
